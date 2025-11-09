@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIDWAYZZ RESTAURANT & GRILL O36</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="animate-header">
+    <h1>MIDWAYZZ RESTAURANT & GRILL O36</h1>
+    <p>Bomet Town, Opposite Sheba Club</p>
+  </header>
+
+  <!-- Welcome Popup -->
+  <section id="popup" class="popup">
+    <div class="popup-content">
+      <p>👋 Hi, I’m new at Bomet. Is Midwayzz offering all kinds of food?</p>
+      <button id="closePopup">Yes, Show Me!</button>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>🍴 Our Meals</h2>
+    <div class="gallery">
+      <div class="meal fade-in"><img src="https://i.imgur.com/k5V6y5A.jpg"><p>Grilled Chicken</p></div>
+      <div class="meal fade-in"><img src="https://i.imgur.com/2A1gT4W.jpg"><p>Classic Burger</p></div>
+      <div class="meal fade-in"><img src="https://i.imgur.com/Isf8d0Q.jpg"><p>Cheese Pizza</p></div>
+      <div class="meal fade-in"><img src="https://i.imgur.com/VkNnIUS.jpg"><p>Fresh Juice</p></div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking">
+    <h2>🛏️ Room Booking</h2>
+    <form id="bookingForm">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="text" id="phone" placeholder="Phone Number" required>
+      <input type="date" id="checkin" required>
+      <input type="number" id="nights" placeholder="Nights" min="1" required>
+      <button type="submit">Book Room</button>
+    </form>
+  </section>
+
+  <!-- Confirm WhatsApp Popup -->
+  <div id="whatsappPopup" class="popup">
+    <div class="popup-content">
+      <p>📩 You’re about to chat with Boss on WhatsApp. Continue?</p>
+      <div class="btn-group">
+        <button id="continueChat">Continue</button>
+        <button id="cancelChat" class="cancel">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Map -->
+  <section id="map">
+    <h2>📍 Find Us</h2>
+    <iframe
+      src="https://www.google.com/maps?q=Bomet%20Town%20Opposite%20Sheba%20Club&output=embed"
+      allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <footer>
+    <p>Contact:</p>
+    <a href="https://wa.me/254724821099?text=Hello%20Boss%20I%20am%20interested%20in%20Midwayzz!" target="_blank">WhatsApp Boss</a>
+    |
+    <a href="https://wa.me/254726954750?text=Hello%20Madam%20Boss!" target="_blank">WhatsApp Madam Boss</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
